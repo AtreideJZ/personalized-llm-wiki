@@ -130,7 +130,6 @@ Karpathy 的 Gist 发出后，社区长出了几十个实现：Obsidian 插件�
 - [LLM Wiki 养了三周，开始出毛病了](https://mp.weixin.qq.com/s/Zoqc9uizk6NsGgAW3ItOTw) — 知识漂移、孤岛、搜索问题的发现与解决
 - [LLM WIKI 知识库 7 个避坑指南](https://mp.weixin.qq.com/s/lPFDirdrt2VWS6nLbQMasg) — 边界设定、模板细化、证据标注、审核流程、版本管理等
 - [给你的 LLM Wiki 加上体检和防漂移](https://mp.weixin.qq.com/s/OTH9rIK7ZeBzK4yvtDvCjA) — Lint 工作流和防漂移实操
-- [qmd](https://github.com/tobi/qmd) — 本地 Markdown 搜索引擎
 
 ## License
 
