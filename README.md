@@ -1,4 +1,4 @@
-![[banner.png]]
+![banner](assets/banner.png)
 # Personalized LLM Wiki
 
 > 一个 Claude Code / Cherry Studio Skill，帮你一键初始化定制化的 LLM-Wiki 知识库。
